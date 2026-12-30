@@ -1,0 +1,36 @@
+# Binary files
+*.dll
+*.o
+*.so
+
+# Directories
+.vscode
+docs
+pkgdown
+src-i386
+src-x64
+test/
+tmp/
+
+# macOS file
+.DS_Store
+
+# R files
+*.Rcheck
+.Rhistory
+.Rproj.user
+.Ruserdata
+.RData
+.Rprofile
+revdep/
+*.tar.gz
+
+# Python files
+__pycache__/
+*.pyc
+
+# Code files
+.claude
+.codex
+.codegraph
+.env

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="786" height="914" viewBox="119 55 786 914">
+  <defs>
+    <linearGradient id="bg-burgundy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#450F22"/>
+      <stop offset="55%" stop-color="#5B162F"/>
+      <stop offset="100%" stop-color="#6E1D3A"/>
+    </linearGradient>
+    <linearGradient id="rim-burgundy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BD4A6F"/>
+      <stop offset="100%" stop-color="#872242"/>
+    </linearGradient>
+  </defs>
+  <path id="outer-rim" d="M480 78.5 Q512 60.8 544 78.5 L861 265 Q893 284 893 322 L893 702 Q893 740 861 759 L544 945.5 Q512 963.2 480 945.5 L163 759 Q131 740 131 702 L131 322 Q131 284 163 265 Z" fill="url(#rim-burgundy)"/>
+  <path id="inner-face" d="M493 114 Q512 103 531 114 L837 294 Q856 305 856 327 L856 697 Q856 719 837 730 L531 910 Q512 921 493 910 L187 730 Q168 719 168 697 L168 327 Q168 305 187 294 Z" fill="url(#bg-burgundy)"/>
+  <path id="white-inlay" d="M493 114 Q512 103 531 114 L837 294 Q856 305 856 327 L856 697 Q856 719 837 730 L531 910 Q512 921 493 910 L187 730 Q168 719 168 697 L168 327 Q168 305 187 294 Z" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-opacity="0.92"/>
+  <!-- Crisp matrix brackets [ ] with generous clearance from diagonal hex walls -->
+  <path id="left-bracket" d="M298 304 L264 304 L264 586 L298 586" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="right-bracket" d="M726 304 L760 304 L760 586 L726 586" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Three 4,096-col sparse block slabs -->
+  <rect x="322" y="316" width="104" height="258" rx="16" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="4.2"/>
+  <rect x="340" y="327" width="68" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.82"/>
+  <rect x="338" y="344" width="32" height="32" rx="7" fill="#F5D38B" fill-opacity="0.96"/>
+  <rect x="378" y="344" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="338" y="388" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="378" y="388" width="32" height="32" rx="7" fill="#F08A8A" fill-opacity="0.96"/>
+  <rect x="338" y="432" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="378" y="432" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="338" y="476" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="378" y="476" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="338" y="520" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="378" y="520" width="32" height="32" rx="7" fill="#F5D38B" fill-opacity="0.96"/>
+  <rect x="460" y="316" width="104" height="258" rx="16" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="4.2"/>
+  <rect x="478" y="327" width="68" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.82"/>
+  <rect x="476" y="344" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="516" y="344" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="476" y="388" width="32" height="32" rx="7" fill="#F08A8A" fill-opacity="0.96"/>
+  <rect x="516" y="388" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="476" y="432" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="516" y="432" width="32" height="32" rx="7" fill="#F5D38B" fill-opacity="0.96"/>
+  <rect x="476" y="476" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="516" y="476" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="476" y="520" width="32" height="32" rx="7" fill="#F08A8A" fill-opacity="0.96"/>
+  <rect x="516" y="520" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="598" y="316" width="104" height="258" rx="16" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.88" stroke-width="4.2"/>
+  <rect x="616" y="327" width="68" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.82"/>
+  <rect x="614" y="344" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="654" y="344" width="32" height="32" rx="7" fill="#F5D38B" fill-opacity="0.96"/>
+  <rect x="614" y="388" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="654" y="388" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="614" y="432" width="32" height="32" rx="7" fill="#F5D38B" fill-opacity="0.96"/>
+  <rect x="654" y="432" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="614" y="476" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="654" y="476" width="32" height="32" rx="7" fill="#F08A8A" fill-opacity="0.96"/>
+  <rect x="614" y="520" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="654" y="520" width="32" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.10"/>
+  <!-- Centered wordmark -->
+  <text id="wordmark" x="512" y="724" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="bold" font-size="96" letter-spacing="-1.2" fill="#FFFFFF">thismatrix</text>
+</svg>

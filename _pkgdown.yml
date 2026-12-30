@@ -1,0 +1,73 @@
+destination: docs
+
+toc:
+  depth: 3
+
+url: https://mengxu98.github.io/thismatrix/
+
+template:
+  bootstrap: 5
+  light-switch: true
+  package: thistemplate
+
+navbar:
+  structure:
+    left:  [reference, news]
+    right: [search, github, mengxu, lightswitch]
+
+  components:
+    github:
+      icon: fab fa-github fa-lg
+      href: https://github.com/mengxu98/thismatrix
+      title: GitHub
+      aria-label: GitHub repository
+
+    mengxu:
+      icon: fas fa-home fa-lg
+      href: https://github.com/mengxu98
+      title: MengXu
+      aria-label: MengXu's GitHub profile
+
+    reference:
+      text: Reference
+      href: reference/index.html
+
+reference:
+
+- subtitle: "Package overview"
+- contents:
+  - thismatrix-package
+  - thismatrix_logo
+  - print.thismatrix_logo
+
+- subtitle: "On-disk 64-bit sparse matrix I/O and S4 class"
+- contents:
+  - DiskMatrix-class
+  - write_disk_matrix
+  - open_disk_matrix
+  - open_disk_matrix_writer
+  - append_disk_matrix
+  - finalize_disk_matrix
+  - normalize_disk_matrix
+  - disk-import
+  - merge_disk_matrices
+  - disk-seurat-helpers
+
+- subtitle: "Out-of-core streaming kernels and analytics"
+- contents:
+  - disk_matrix_stats
+  - row_vars
+  - col_vars
+  - disk_group_stats
+  - disk_wilcox_markers
+  - disk_vst_pass1
+  - disk_vst_pass2
+  - disk_pca_gram
+  - disk_pca_project
+  - disk_lsi_marginals
+  - disk_lsi_sketch
+  - disk_lsi_fused_aat
+  - disk_lsi_project
+  - disk_lsi_rmul
+  - disk_lsi_cache_build
+  - disk_lsi_cache_aat

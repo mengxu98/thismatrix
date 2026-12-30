@@ -1,0 +1,43 @@
+Type: Package
+Package: thismatrix
+Title: Out-of-Core 64-Bit Sparse Matrices
+Version: 0.1.0
+Date: 2026-12-25
+Authors@R:
+    c(
+    person(given = "Meng", family = "Xu", email = "mengxu98@qq.com", role = c("aut", "cre"), comment = c(ORCID = "0000-0002-8300-1054"))
+    )
+Maintainer: Meng Xu <mengxu98@qq.com>
+Description: Provides a 64-bit disk-backed sparse matrix representation
+    and out-of-core numerical routines for large-scale sparse matrices
+    exceeding standard 32-bit sparse matrix limits. Supports streaming
+    import and writing, lazy subsetting and normalization, grouped
+    summaries, and dimensionality reduction under bounded memory.
+License: MIT + file LICENSE
+URL: https://github.com/mengxu98/thismatrix
+BugReports: https://github.com/mengxu98/thismatrix/issues
+SystemRequirements: C++17
+Depends:
+    R (>= 4.1.0)
+Imports:
+    cli,
+    Matrix,
+    methods,
+    Rcpp,
+    thisutils (>= 0.5.5),
+    tools,
+    utils
+Suggests:
+    hdf5r,
+    SeuratObject,
+    testthat (>= 3.1.7)
+LinkingTo:
+    Rcpp,
+    RcppArmadillo
+Remotes:
+    mengxu98/thisutils
+Config/Needs/website: mengxu98/thistemplate
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-US
+Config/roxygen2/version: 8.1.2
